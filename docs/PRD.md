@@ -8,7 +8,7 @@ Je veux centraliser des recettes partagées par différents utilisateurs avec de
 
 La cible principale de ce projet est constituée d’amateurs de pâtisserie, allant des débutants aux passionnés. Il s’agit de personnes qui **aiment cuisiner des desserts à la maison**, que ce soit pour le plaisir, pour leur entourage ou pour développer progressivement leurs compétences. Elles cherchent régulièrement de nouvelles recettes afin de varier leurs créations et d’améliorer leur pratique.
 
-Un persona typique pourrait être **une personne entre 18 et 40 ans**, active sur internet et les réseaux sociaux, qui utilise déjà des plateformes comme des blogs culinaires, YouTube ou des applications de recettes. Elle est habituée à rechercher des informations en ligne, mais se sent souvent perdue face à la quantité de contenus disponibles et au manque de fiabilité de certaines recettes.
+Un persona typique pourrait être **une personne entre 18 et 45 ans**, active sur internet et les réseaux sociaux, qui utilise déjà des plateformes comme des blogs culinaires, YouTube ou des applications de recettes. Elle est habituée à rechercher des informations en ligne, mais se sent souvent perdue face à la quantité de contenus disponibles et au manque de fiabilité de certaines recettes.
 
 Ce persona a un besoin clair de **simplicité et de confiance** : il veut accéder rapidement à des recettes testées et validées par d’autres utilisateurs, sans devoir comparer de multiples sources. Les avis et commentaires jouent un rôle important dans sa décision, car ils lui permettent de juger la difficulté réelle d’une recette et sa réussite.
 
