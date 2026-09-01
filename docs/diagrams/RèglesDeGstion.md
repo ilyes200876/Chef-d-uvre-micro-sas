@@ -1,0 +1,14 @@
+- Un utilisateur manipule **0 à n** publications.
+- Une publication est manipulé par **1 et 1** seul utilisateur.
+- Un utilisateur ajoute **0 à n** publications en favoris. 
+- Une publication est ajoutée en favori par **0 à n** utilisateurs.
+- Une publication contient **0 à n** commentaires.
+- Un commentaire est contenu dans **1 et 1** seul publication.
+- Une publication appartient à **1 à n** catégories.
+- Une catégorie est appartenue à **0 à n** publications.
+- Un commentaire est publié par **1 et 1** seul utilisateur.
+- Un utilisateur publie **0 à n** commentaires.
+- **Un utilisateur** a un username, un email et un mot de passe.
+- **Une publication** a une image, Un titre une description et une date de publication.
+- **Un commentaire** a un text et une date de publication.
+- **Une Catégorie** contient un titre.
